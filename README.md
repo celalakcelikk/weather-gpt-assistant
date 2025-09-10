@@ -1,11 +1,11 @@
 # 🌤️ Weather GPT Assistant
 
-A smart weather assistant powered by **GPT-4 Function Calling** and **OpenWeather API**.  
+A smart weather assistant powered by **GPT Function Calling** and **OpenWeather API**.  
 It suggests what to **wear**, **do**, and **prepare for** — all based on real-time and forecasted weather data.
 
 ## 🚀 Features
 
-- ✨ GPT-4 with Function Calling
+- ✨ GPT with Function Calling
 - 🌍 Real-time & 7-day weather forecasts
 - 👕 Outfit suggestions with emojis
 - 🏞️ Activity planning tips
@@ -31,7 +31,8 @@ It suggests what to **wear**, **do**, and **prepare for** — all based on real-
   ├── src/
   │   ├── services/          # Service-level logic (TBD)
   │   ├── tools/             # Tool calling: weather fetch, GPT call
-  │   └── utils/             # Constants, formatter, logging, prompt initializer
+  │   └── gpt_call.py        # GPT call
+  ├── utils/                 # Constants, formatter, logging, prompt initializer
   ├── .env.example           # Sample environment config
   ├── app.py                 # Streamlit entrypoint
   └── README.md
