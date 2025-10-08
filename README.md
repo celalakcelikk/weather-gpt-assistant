@@ -3,6 +3,13 @@
 A smart weather assistant powered by **GPT Function Calling** and **OpenWeather API**.  
 It suggests what to **wear**, **do**, and **prepare for** — all based on real-time and forecasted weather data.
 
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3.11+-blue?logo=python" />
+  <img src="https://img.shields.io/badge/Framework-Streamlit-ff4b4b?logo=streamlit" />
+  <img src="https://img.shields.io/badge/AI-OpenAI_API-412991?logo=openai" />
+  <img src="https://img.shields.io/badge/License-MIT-green" />
+</p>
+
 ## 🚀 Features
 
 - ✨ GPT with Function Calling
